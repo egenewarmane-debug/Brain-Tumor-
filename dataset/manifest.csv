@@ -1,0 +1,7 @@
+patient_id,image_path,mask_path
+case_000,dataset\imagesTr\case_000_t1ce.nii.gz,dataset\masksTr\case_000.nii.gz
+case_001,dataset\imagesTr\case_001_t1ce.nii.gz,dataset\masksTr\case_001.nii.gz
+case_002,dataset\imagesTr\case_002_t1ce.nii.gz,dataset\masksTr\case_002.nii.gz
+case_003,dataset\imagesTr\case_003_t1ce.nii.gz,dataset\masksTr\case_003.nii.gz
+case_004,dataset\imagesTr\case_004_t1ce.nii.gz,dataset\masksTr\case_004.nii.gz
+test_000,dataset\imagesTs\test_000_t1ce.nii.gz,
